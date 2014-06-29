@@ -4,7 +4,7 @@ New Manhattan was built to house the people and business displaced when Old Manh
 
 ### Landscape
 
-New Manhattan is a linear city built along the banks of the Hudson Riven.
+New Manhattan is a linear city built along the banks of the Hudson River.
 
 ### Green Space Classification
 
