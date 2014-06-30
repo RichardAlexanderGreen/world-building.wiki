@@ -1,10 +1,13 @@
 ### Sleeping Rooms
-Bedrooms should have light from the sunrise. Waking with the sunrise encourages good health and and morning energy. Assure that bedrooms have windows or skylights facing East.
+Bedrooms should have light from the sunrise. Waking with the sunrise encourages good health and and morning energy. Assure that bedrooms have windows facing East.
 
 ### Work Rooms, Kitchens, and Reading Rooms.
 Daytime work rooms should have light from the North. The rooms will feel cooler, be cooler. The light should not blind the worker. 
 
 However, some work requires bright light. So this rule should be mediated by the experience of the worker. If more light is needed, a Southern exposure will provide it. But one must consider the placement of windows and work areas carefully.
+
+### Dining, Sitting, Entertaining
+Rooms for dining, sitting, or entertaining should receive light from the sunset. These rooms should have windows facing West.
 
 ### Green Space
 Ideally, when one sees the sun, its light is filtered through the green leaves of plants. Every side of a residence should have year-around trees or vines or bamboo growing nearby if the climate permits it, or inside if the climate does not. This means that residences built in hostile places might be built within a green house. As a compromise, a similar effect may be obtained by assuring that there is a place for plants in front of every window.  
