@@ -1,5 +1,5 @@
 ### Sleeping Rooms
-Bedrooms should be have light from the sunrise. Waking with the sunrise encourages good health and and morning energy.
+Bedrooms should have light from the sunrise. Waking with the sunrise encourages good health and and morning energy. Assure that bedrooms have windows or skylights facing East.
 
 ### Work Rooms, Kitchens, and Reading Rooms.
 Daytime work rooms should have light from the North. The rooms will feel cooler, be cooler. The light should not blind the worker. 
