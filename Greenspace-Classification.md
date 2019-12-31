@@ -1,4 +1,5 @@
-### Greenspace Classification (a quality metric)
+### Greenspace Classification 
+This is intended to be an index of quality for residential neighborhoods.
 * Class A: The greenspace between any two buildings is greater than the combined heights of the buildings.
 * Class B: The greenspace between any two buildings is greater than the height of the taller building.
 * Class C: The greenspace between any two buildings is greater than the height of the shorter building.
