@@ -1,6 +1,7 @@
 ## Overview
-Chinese Feng Shui seems to me to be a lot of nonsense. So I have invented my own - based on my own aesthetics. Window directions are for the Northern Hemisphere. For the Southern Hemisphere, North and South should be interchanged, but East and West remain the same.
+Chinese Feng Shui seems to me to be a lot of nonsense. So I have invented my own - based on my own aesthetics. 
 ## The Tao of Windows
+Window directions are for the Northern Hemisphere. For the Southern Hemisphere, North and South should be interchanged, but East and West remain the same.
 ### Sleeping Rooms
 Bedrooms should have light from the sunrise. Waking with the sunrise encourages good health and and morning energy. Assure that bedrooms have windows facing East.
 
