@@ -10,6 +10,6 @@ The landscape is dominated by residence towers of 10 to 20 floors surrounded by 
 
 People who live in New Manhattan do not need personal vehicles, so parking is not an issue and is simply not provided. When a citizen of the modern city visits another place where personal transportation is needed, they simply rent one at a travel nexus. 
 
-The residential buildings are all "Class A: in terms of their [[Greenspace Classification]].
+The residential buildings are mostly "Class B: in terms of their [[Greenspace Classification]].
 
 
