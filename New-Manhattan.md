@@ -17,4 +17,5 @@ People who live in New Manhattan do not need personal vehicles, so parking is no
 * Class D: "Dense" - The green-space between buildings is less than the height of the shorter building.
 * Class P: "Paved" - There is no green-space between buildings.
 * Class S: "Shadowed" One of the buildings is in the other's shadow for 50% of some days.
-* Class I: "Industrial" Tenant windows face shadow, interiors, alleys or streets. 
+* Class I: "Industrial" Tenant windows (if any) face spaces where plants cannot grow. 
+
