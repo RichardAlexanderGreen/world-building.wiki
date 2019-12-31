@@ -1,3 +1,5 @@
+## Overview
+Chinese Feng Shui seems to me to be a lot of nonsense. So I have invented my own - based on my own aesthetics. 
 ## The Tao of Windows
 ### Sleeping Rooms
 Bedrooms should have light from the sunrise. Waking with the sunrise encourages good health and and morning energy. Assure that bedrooms have windows facing East.
