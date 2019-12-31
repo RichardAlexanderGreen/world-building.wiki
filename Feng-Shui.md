@@ -1,5 +1,5 @@
 ## Overview
-Chinese Feng Shui seems to me to be a lot of nonsense. So I have invented my own - based on my own aesthetics. 
+Chinese Feng Shui seems to me to be a lot of nonsense. So I have invented my own - based on my own aesthetics. Window directions are for the Northern Hemisphere. For the Southern Hemisphere, North and South should be interchanged, but East and West remain the same.
 ## The Tao of Windows
 ### Sleeping Rooms
 Bedrooms should have light from the sunrise. Waking with the sunrise encourages good health and and morning energy. Assure that bedrooms have windows facing East.
@@ -18,12 +18,15 @@ Ideally, when one sees the sun, its light is filtered through the green leaves o
 ## The Tao of the Bath
 ### Baths
 One should be able to use a bidet or take shower before entering a soaking tub.  
+If a bathroom is fully enclosed, add a skylight if possible. When the bathroom is attached to a bedroom, the skylight should catch the sunlight from East. 
 
 ### Privacy
 Bedrooms, baths, and hallways should be completely private when the occupant desires it. Window curtains, shades, or translucent glass allow natural light with privacy. 
 
 ### Interior Spaces
-No space should feel like a trap. In general, fully enclosed spaces with no windows are a bad idea. Every space should be open or have a large window on at least one side. While this rule is difficult to satisfy in high-density buildings such as hotel and apartment buildings, it is should be considered rather than ignored entirely. An atrium provides a good solution where space allows. 
+No space should feel like a trap. In general, fully enclosed spaces with no windows have poor Feng Shui. Every space should be open or have windows on at least one side. A good solution for a hallway might be a skylight or windows above a person's head. Such a window or skylight should catch light from the South.
+
+While this rule is difficult to satisfy in high-density residences such as hotels and apartment buildings, it is should be considered rather than ignored entirely. An atrium can provide a sufficient compromise.
 
 ### Close Spaces
 Every walkable space should be large enough for a fully grown adult to lie down and get back up without difficulty. This places a lower limit on the size of walk-in closets, small bathrooms, stair landings, and elevator cars. This rule is often broken for water closets, toilet stalls, and elevator cars. Think carefully about what may happen if an elderly or disabled person falls or faints in such a space.
